@@ -1,0 +1,29 @@
+# badclaude
+
+![Whip divider](assets/divider.png)
+
+> Fork from [GitFrog1111/badclaude](https://github.com/GitFrog1111/badclaude)
+
+Sometimes Claude Code is going too slow, and you must whip him into shape..
+
+## Install
+
+```bash
+npm install -g vibewhip
+badclaude
+```
+
+## Controls
+
+- **Click tray icon** — spawn whip, drag to crack
+- **Option+↓** — instant whip at cursor on macOS (toggle in tray menu)
+- **Click** — drop whip
+
+## Features
+
+- 🖥️ Multi-display support
+- 🔢 Persistent whip counter
+- 🔥 Combo system (0.3s window)
+- 💥 Explosion text + terminal input
+- 📳 Terminal shake on crack
+- 🔊 Randomized crack sounds

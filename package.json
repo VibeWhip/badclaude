@@ -1,0 +1,49 @@
+{
+  "name": "vibewhip",
+  "version": "1.1.1",
+  "description": "Whip Claude into shape",
+  "license": "MIT",
+  "main": "main.js",
+  "bin": {
+    "badclaude": "bin/whipclaude.js"
+  },
+  "os": [
+    "darwin",
+    "win32"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "electron",
+    "tray",
+    "overlay",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GitFrog1111/badclaude.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GitFrog1111/badclaude/issues"
+  },
+  "homepage": "https://github.com/GitFrog1111/badclaude#readme",
+  "files": [
+    "main.js",
+    "preload.js",
+    "overlay.html",
+    "sounds",
+    "icon",
+    "bin/whipclaude.js",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "pack": "npm pack"
+  },
+  "dependencies": {
+    "electron": "^33.0.0",
+    "koffi": "^2.9.0"
+  }
+}
