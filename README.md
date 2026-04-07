@@ -6,6 +6,10 @@
 
 Sometimes Claude Code is going too slow, and you must whip him into shape..
 
+## Preview
+
+![BadClaude preview](assets/readme-preview.jpg)
+
 ## Install
 
 ```bash
