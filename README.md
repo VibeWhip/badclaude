@@ -10,7 +10,7 @@ Sometimes Claude Code is going too slow, and you must whip him into shape..
 
 ## Preview
 
-![BadClaude preview](assets/readme-preview.jpg)
+https://github.com/user-attachments/assets/0bc3f79c-ae39-4ab0-9206-e423a11e4dc9
 
 ## Install
 
