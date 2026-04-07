@@ -36,7 +36,8 @@
     "sounds",
     "icon",
     "bin/whipclaude.js",
-    "README.md"
+    "README.md",
+    "README.zh-CN.md"
   ],
   "scripts": {
     "start": "electron .",

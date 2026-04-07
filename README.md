@@ -1,5 +1,7 @@
 # badclaude
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 ![Whip divider](assets/divider.png)
 
 > Built on top of badclaude with many additional features. Current repo: [VibeWhip/badclaude](https://github.com/VibeWhip/badclaude). Forked from [GitFrog1111/badclaude](https://github.com/GitFrog1111/badclaude).
