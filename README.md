@@ -2,7 +2,7 @@
 
 ![Whip divider](assets/divider.png)
 
-> Forked from [GitFrog1111/badclaude](https://github.com/GitFrog1111/badclaude). Current repo: [VibeWhip/badclaude](https://github.com/VibeWhip/badclaude)
+> Built on top of badclaude with many additional features. Current repo: [VibeWhip/badclaude](https://github.com/VibeWhip/badclaude). Forked from [GitFrog1111/badclaude](https://github.com/GitFrog1111/badclaude).
 
 Sometimes Claude Code is going too slow, and you must whip him into shape..
 
